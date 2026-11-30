@@ -20,9 +20,10 @@ Tara's skillz which won't ever pay the billz (but do important things anyway)
 copilot plugin marketplace add taraxvoid/skills
 copilot plugin install trans-rights@taraxvoid-skills
 copilot plugin install trans-wrongs@taraxvoid-skills
-copilot plugin install pr-followup@taraxvoid-skills
-copilot plugin install plan-docs@taraxvoid-skills
 ```
+
+`pr-followup` and `plan-docs` are Claude Code only: they rely on its
+scheduling (`ScheduleWakeup`, `CronCreate`) and Artifact tools.
 
 ## Skills
 
