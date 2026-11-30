@@ -1,0 +1,7 @@
+{
+  "name": "pr-followup",
+  "description": "Bounded follow-up on a PR you opened: check CI and reviews, fix or decline findings, reply on and resolve review threads, stop when quiet.",
+  "version": "1.0.0",
+  "author": { "name": "Tara" },
+  "license": "MIT"
+}
