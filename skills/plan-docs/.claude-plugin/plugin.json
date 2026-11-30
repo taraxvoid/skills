@@ -1,0 +1,7 @@
+{
+  "name": "plan-docs",
+  "description": "Keep specs and plans out of the repo: markdown under ~/.claude/plans, an HTML rendering published as an artifact, linked from the issue.",
+  "version": "1.0.0",
+  "author": { "name": "Tara" },
+  "license": "MIT"
+}

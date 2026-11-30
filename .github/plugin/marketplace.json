@@ -17,6 +17,18 @@
       "source": "./skills/trans-wrongs",
       "version": "1.2.0",
       "description": "Flag forms/copy that force binary/assumed gender, sexuality, relationship structure, or legal-only names onto users, as a one-time repo audit or a PR/diff-time check."
+    },
+    {
+      "name": "pr-followup",
+      "source": "./skills/pr-followup",
+      "version": "1.0.0",
+      "description": "Bounded follow-up on a PR you opened: check CI and reviews, fix or decline findings, reply on and resolve review threads, stop when quiet."
+    },
+    {
+      "name": "plan-docs",
+      "source": "./skills/plan-docs",
+      "version": "1.0.0",
+      "description": "Keep specs and plans out of the repo: markdown under ~/.claude/plans, an HTML rendering published as an artifact, linked from the issue."
     }
   ]
 }
