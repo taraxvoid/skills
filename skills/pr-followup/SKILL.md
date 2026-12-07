@@ -24,6 +24,25 @@ open. This skill keeps a PR moving without looping forever.
 Keep every `gh` call a bare call of its own: no pipes, chains or shell loops
 around it. Trim output with `--jq`, `-q` or `--json` fields.
 
+## Requesting a CodeRabbit review
+
+CodeRabbit does not auto-review public repos with fewer than 10 stars. It posts
+a status comment saying so, with a "Trigger review" checkbox. When you see that
+comment, request the review with a comment instead of ticking the box:
+
+```
+gh pr comment <pr> --body "@coderabbitai review"
+```
+
+- Skip draft PRs. Request once the PR is ready for review.
+- Request again only after a round that pushed changes, never while a request
+  is still unanswered.
+- A request counts like a push: schedule a re-check for it.
+- If CodeRabbit replies that the review limit is reached, don't retry. Say the
+  review is still outstanding.
+- No CodeRabbit comment at all means it likely isn't installed on the repo:
+  don't post the command.
+
 ## Replying and resolving
 
 `gh api` stays read-only, so thread writes go through two gh aliases:
@@ -41,8 +60,8 @@ If the aliases are missing, say so instead of working around it.
   minutes later: `ScheduleWakeup` under `/loop`, otherwise `CronCreate` with
   `recurring: false`. Scheduled re-checks only fire while the session stays
   open, so say the re-check is pending and won't run if the session closes.
-- A check that pushed changes schedules one more re-check about 10 minutes
-  later (new pushes retrigger the bots).
+- A check that pushed changes or requested a review schedules one more
+  re-check about 10 minutes later.
 - A follow-up check (not the first one) that finds no new comments, no new
   reviews and CI green (or still pending with no failures) stops: schedule
   nothing more and say the PR is quiet.
